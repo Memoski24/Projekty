@@ -1,0 +1,115 @@
+{
+  "name": "kk",
+  "cards": [
+    {
+      "template": {
+        "name": "Magic: The Gathering (63x88 mm)",
+        "width": 252,
+        "height": 352,
+        "font": [
+          "Garamond",
+          16,
+          "bold"
+        ],
+        "name_pos": [
+          126,
+          30
+        ],
+        "subtitle_font": [
+          "Garamond",
+          12,
+          "italic"
+        ],
+        "subtitle_pos": [
+          66,
+          205
+        ],
+        "desc_font": [
+          "Garamond",
+          14
+        ],
+        "desc_pos": [
+          66,
+          230
+        ],
+        "desc_x": 25,
+        "desc_y": 230,
+        "desc_width": 201,
+        "bg": "#e6d8b8"
+      },
+      "name": "Wpisz nazwę karty...",
+      "subtitle": "Wpisz tytuł opisu...",
+      "desc": "Wpisz opis karty...",
+      "name_pos": [
+        126,
+        30
+      ],
+      "subtitle_pos": [
+        66,
+        205
+      ],
+      "desc_pos": [
+        25,
+        230
+      ],
+      "user_image": null,
+      "user_image_size": null,
+      "user_image_pos": null
+    },
+    {
+      "template": {
+        "name": "Magic: The Gathering (63x88 mm)",
+        "width": 252,
+        "height": 352,
+        "font": [
+          "Garamond",
+          16,
+          "bold"
+        ],
+        "name_pos": [
+          126,
+          30
+        ],
+        "subtitle_font": [
+          "Garamond",
+          12,
+          "italic"
+        ],
+        "subtitle_pos": [
+          66,
+          205
+        ],
+        "desc_font": [
+          "Garamond",
+          14
+        ],
+        "desc_pos": [
+          66,
+          230
+        ],
+        "desc_x": 25,
+        "desc_y": 230,
+        "desc_width": 201,
+        "bg": "#e6d8b8"
+      },
+      "name": "Wpisz nazwę karty...",
+      "subtitle": "Wpisz tytuł opisu...",
+      "desc": "Wpisz opis karty...",
+      "name_pos": [
+        126,
+        30
+      ],
+      "subtitle_pos": [
+        66,
+        205
+      ],
+      "desc_pos": [
+        25,
+        230
+      ],
+      "user_image": null,
+      "user_image_size": null,
+      "user_image_pos": null
+    }
+  ]
+}
