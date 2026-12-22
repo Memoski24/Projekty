@@ -1,0 +1,29 @@
+<?xml version= "1.0" encoding="UTF-8" ?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="japan">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="horse" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="name" type="xs:string"/>
+                            <xs:element name="sex" type="xs:string"/>
+                            <xs:element name="trainer" type="xs:string"/>
+                            <xs:element name="owner" type="xs:string"/>
+                            <xs:element name="age" type="xs:integer"/>
+                            <xs:element name="performance">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="wins" type="xs:integer"/>
+                                        <xs:element name="loses" type="xs:integer"/>
+                                        <xs:element name="races" type="xs:integer"/>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

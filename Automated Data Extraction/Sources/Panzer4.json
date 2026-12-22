@@ -1,0 +1,25 @@
+{
+	"id": 1,
+	"Name": "Panzer4",
+	"Variant": "Medium_Tank",
+	"Special": false,
+	"Type": "Vehicle",
+	"Health": {
+		"Hitpoints": 720,
+		"Target_Size": 20
+	},
+	"Stats": {
+		"Max_Range": 35,
+		"Speed": 5.25,
+		"Acceleration": 2,
+		"Deceleration": 3
+	},
+	"Cost": {
+		"Manpower": 360,
+		"Upkeep": 22.75,
+		"Fuel": 100,
+		"Build_Time": 45,
+		"Reinforce_Cost": 180,
+		"Reinforce_Time": 45
+	}
+}

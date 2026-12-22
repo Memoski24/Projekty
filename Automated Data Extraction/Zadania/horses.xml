@@ -1,0 +1,39 @@
+<?xml version= "1.0" encoding="UTF-8" ?>
+<japan>
+    <horse>
+        <name>Tokai Teio</name>
+        <sex>c</sex>
+        <trainer>Shouichi Matsumoto</trainer>
+        <owner>	Masanori Uchimura</owner>
+        <age>3</age>
+        <performance>
+            <wins>9</wins>
+            <loses>3</loses>
+            <races>12</races>
+        </performance>
+    </horse>
+    <horse>
+        <name>Mayano Top Gun</name>
+        <sex>c</sex>
+        <trainer>Masahiro Sakaguchi</trainer>
+        <owner>Yu Tadokoro</owner>
+        <age>3</age>
+        <performance>
+            <wins>8</wins>
+            <loses>13</loses>
+            <races>21</races>
+        </performance>
+    </horse>
+    <horse>
+        <name>Vodka</name>
+        <sex>f</sex>
+        <trainer>Katsuhiko Sumii</trainer>
+        <owner>Yuzo Tanimizu</owner>
+        <age>4</age>
+        <performance>
+            <wins>10</wins>
+            <loses>16</loses>
+            <races>26</races>
+        </performance>
+    </horse>
+</japan>

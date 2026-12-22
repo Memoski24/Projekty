@@ -1,0 +1,291 @@
+@prefix : <http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/> .
+
+<http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4> rdf:type owl:Ontology ;
+                                                                          rdfs:comment "ontologia dotycząca pojazdów pancernych" .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/aim_support
+:aim_support rdf:type owl:ObjectProperty ;
+             rdfs:domain [ rdf:type owl:Class ;
+                           owl:unionOf ( :Scout_car
+                                         :Specialized
+                                       )
+                         ] ;
+             rdfs:range :Artilery .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/attack
+:attack rdf:type owl:ObjectProperty ;
+        rdfs:domain :Infantry ;
+        rdfs:range :Tank .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/defence
+:defence rdf:type owl:ObjectProperty ;
+         rdfs:domain :Armored_vehicle ;
+         rdfs:range :Tank .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/fire_support
+:fire_support rdf:type owl:ObjectProperty ;
+              rdfs:domain :Artilery ;
+              rdfs:range owl:Thing .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/is_transported
+:is_transported rdf:type owl:ObjectProperty ;
+                owl:inverseOf :transport ;
+                rdfs:domain :Infantry ;
+                rdfs:range :Infantry_transport .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/repairs
+:repairs rdf:type owl:ObjectProperty ;
+         rdfs:domain :Specialized ;
+         rdfs:range :Tank .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/sabotage
+:sabotage rdf:type owl:ObjectProperty ;
+          rdfs:domain :Specialized ;
+          rdfs:range :Artilery .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/scout
+:scout rdf:type owl:ObjectProperty ;
+       rdfs:domain :Scout_car ;
+       rdfs:range :Artilery .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/take_action_with
+:take_action_with rdf:type owl:ObjectProperty ;
+                  rdfs:domain :Armored_vehicle ;
+                  rdfs:range :Infantry .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/tows
+:tows rdf:type owl:ObjectProperty ;
+      rdfs:domain :Armored_vehicle ;
+      rdfs:range :Light_artilery .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/transport
+:transport rdf:type owl:ObjectProperty ;
+           rdfs:domain :Infantry_transport ;
+           rdfs:range :Infantry .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/works_with
+:works_with rdf:type owl:ObjectProperty ;
+            rdfs:domain owl:Thing ;
+            rdfs:range owl:Thing .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/count
+:count rdf:type owl:DatatypeProperty ;
+       rdfs:domain owl:Thing ;
+       rdfs:range xsd:integer .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/faction
+:faction rdf:type owl:DatatypeProperty ;
+         rdfs:domain owl:Thing ;
+         rdfs:range xsd:string .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Armored_vehicle
+:Armored_vehicle rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Artilery
+:Artilery rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Heavy_artilery
+:Heavy_artilery rdf:type owl:Class ;
+                rdfs:subClassOf :Artilery ;
+                owl:disjointWith :Light_artilery .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Heavy_tank
+:Heavy_tank rdf:type owl:Class ;
+            rdfs:subClassOf :Tank .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Infantry
+:Infantry rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Infantry_support
+:Infantry_support rdf:type owl:Class ;
+                  rdfs:subClassOf :Armored_vehicle .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Infantry_transport
+:Infantry_transport rdf:type owl:Class ;
+                    rdfs:subClassOf :Armored_vehicle .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Light_artilery
+:Light_artilery rdf:type owl:Class ;
+                rdfs:subClassOf :Artilery .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Light_tank
+:Light_tank rdf:type owl:Class ;
+            rdfs:subClassOf :Tank .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Medium_tank
+:Medium_tank rdf:type owl:Class ;
+             rdfs:subClassOf :Tank .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Regular
+:Regular rdf:type owl:Class ;
+         rdfs:subClassOf :Infantry ;
+         owl:disjointWith :Specialized .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Scout_car
+:Scout_car rdf:type owl:Class ;
+           rdfs:subClassOf :Armored_vehicle .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Specialized
+:Specialized rdf:type owl:Class ;
+             rdfs:subClassOf :Infantry .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Tank
+:Tank rdf:type owl:Class .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4#10,5_cm_leFH_18(M)
+<http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4#10,5_cm_leFH_18(M)> rdf:type owl:NamedIndividual ,
+                                                                                                     :Light_artilery .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Fusiliers
+:Fusiliers rdf:type owl:NamedIndividual ,
+                    :Specialized ;
+           :faction "Germany" .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Gustawo
+:Gustawo rdf:type owl:NamedIndividual ,
+                  :Specialized .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Opel_blitz
+:Opel_blitz rdf:type owl:NamedIndividual ,
+                     :Infantry_transport ;
+            :transport :grenadiers .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Paratropers
+:Paratropers rdf:type owl:NamedIndividual ,
+                      :Specialized .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Puma
+:Puma rdf:type owl:NamedIndividual ,
+               :Scout_car ;
+      :take_action_with :grenadiers .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/Sherman
+:Sherman rdf:type owl:NamedIndividual ,
+                  :Medium_tank ;
+         :faction "USA" .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/engineers
+:engineers rdf:type owl:NamedIndividual ,
+                    :Specialized ;
+           :repairs :panzer_4 ;
+           :faction "Germany" .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/grenadiers
+:grenadiers rdf:type owl:NamedIndividual ,
+                     :Regular ;
+            :attack :Sherman .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/panzer_2
+:panzer_2 rdf:type owl:NamedIndividual ,
+                   :Light_tank .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/panzer_4
+:panzer_4 rdf:type owl:NamedIndividual ,
+                   :Medium_tank .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/panzer_5_panther
+:panzer_5_panther rdf:type owl:NamedIndividual ,
+                           :Heavy_tank .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/panzer_6_tiger
+:panzer_6_tiger rdf:type owl:NamedIndividual ,
+                         :Heavy_tank .
+
+
+###  http://www.semanticweb.org/matik/ontologies/2026/5/untitled-ontology-4/panzergrenadiers
+:panzergrenadiers rdf:type owl:NamedIndividual ,
+                           :Regular .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Armored_vehicle
+                :Artilery
+                :Infantry
+                :Tank
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Heavy_tank
+                :Light_tank
+                :Medium_tank
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Infantry_support
+                :Infantry_transport
+                :Scout_car
+              )
+] .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
