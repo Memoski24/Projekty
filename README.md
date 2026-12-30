@@ -1,2 +1,2 @@
 # Projekty
-Repozytorium do kontrolowania wersji moich projektów z kodowania i przetrzymywania poprzednich projektów
+Repozytorium do kontrolowania wersji i magazynowania projektów indywidualnych jak i tych ze studiów.
